@@ -1,0 +1,70 @@
+ULTRA-REALISTIC CINEMATIC "TOXIC" POSTER — ABSOLUTE FACE IDENTITY LOCK
+
+Use Reference Image 1 as the ONLY source of facial identity and Reference Image 2 as the exact visual reference for the poster, outfit, styling, pose, and composition.
+
+1. ABSOLUTE FACE IDENTITY LOCK — HIGHEST PRIORITY
+
+Reproduce the exact same person from Reference Image 1.
+
+- Preserve 100% original facial identity.
+- Zero intentional facial modifications.
+- Do NOT change face shape, jawline, cheekbones, forehead, nose, lips, eyes, eyebrows, ears, chin, or facial proportions.
+- Preserve original skin tone, natural skin texture, facial marks, and distinctive features.
+- No beautification, no face enhancement, no artificial facial reconstruction.
+- Do not make the face more handsome, mature, younger, older, or different.
+- The generated person must be immediately recognizable as the exact same individual from Reference Image 1.
+
+STRICT RULE: Facial identity must always take priority over artistic styling. Never redesign or reinterpret the face.
+
+2. EXACT OUTFIT AND STYLING
+
+Recreate the outfit from Reference Image 2 exactly:
+
+- Oversized textured grey shirt.
+- Same grey shade, fabric texture, collar design, loose fit, and natural wrinkles.
+- Shirt slightly open at the upper chest, exactly like the reference.
+- Black rectangular sunglasses with dark lenses.
+- Messy, voluminous, layered hairstyle matching the reference styling, without changing the person's facial identity.
+- Same casual, confident and stylish appearance.
+
+Do not replace the shirt with another outfit. Do not change its color, design, or texture.
+
+3. EXACT POSE AND BODY POSITION
+
+- Medium portrait composition, approximately waist-up.
+- Body slightly turned sideways.
+- Head naturally turned toward the right.
+- Looking sideways with a confident attitude.
+- Relaxed shoulders and natural posture.
+- Preserve the reference image's overall body positioning and framing.
+
+4. BACKGROUND AND TYPOGRAPHY
+
+- Deep blood-red textured grunge background.
+- Giant bold cream-colored typography spelling "TOXIC" behind the subject.
+- Tall, condensed, extra-bold uppercase font.
+- Subject positioned in front of the typography, naturally overlapping the letters.
+- Cinematic red-and-cream color contrast.
+- Subtle vintage film grain and dramatic poster texture.
+
+5. LIGHTING AND IMAGE QUALITY
+
+- Ultra-realistic cinematic photography.
+- Professional movie-poster color grading.
+- Natural skin details and realistic fabric texture.
+- Dramatic but balanced lighting.
+- Sharp facial details.
+- High-resolution professional editorial finish.
+- No cartoon effect, no painting effect, no artificial-looking face.
+
+6. STRICT NEGATIVE INSTRUCTIONS
+
+Different face, face swap artifacts, altered facial identity, changed jawline, changed nose, changed lips, changed eyes, different skin tone, artificial face, AI-generated facial reconstruction, beauty filter, plastic skin, different shirt, different shirt color, different sunglasses, different pose, incorrect typography, distorted body, extra fingers, blurry face, low resolution.
+
+FINAL COMMAND
+
+Reference Image 1 controls facial identity. Reference Image 2 controls the complete visual design.
+
+Never sacrifice facial identity to match the poster. Never sacrifice the exact outfit to create a new design.
+
+The final result must look like the actual person from Reference Image 1 photographed in the exact cinematic "TOXIC" poster styling of Reference Image 2.
